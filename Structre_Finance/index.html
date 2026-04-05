@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Structure-finance</title>
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+<body>
+    <header>
+        <div class="outside">
+            <p>📒 Tài Chính Cá Nhân K25_Rikkei</p>
+            <div class="inside">
+                <select id="user-menu">
+                    <option value="">Tài khoản</option>
+                    <option value="logout">Đăng xuất</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="top">
+            <div class="inside-top">
+                <h2>🎯 Kiểm soát chi tiêu thông minh</h2>
+                <p>Theo dõi ngân sách và thu chi hằng tháng dễ dàng</p>
+            </div>
+        </div>
+
+        <div class="mid">
+            <h1>📊 Quản Lý Tài Chính Cá Nhân</h1>
+
+            <div class="balance-box">
+                <div class="above">
+                <p class="label">Số tiền còn lại</p>
+                <h2 class="amount" id="amoutEl">0 VND</h2>
+                </div>
+                <div class="under">
+                <p class="label">Đã chi</p>
+                <h2 class="amout-left"></h2>
+                </div>
+            </div>
+
+            <div class="card card-top card-top-one">
+                <label for="date">📅 Chọn tháng</label>
+                <input type="month" id="date">
+                
+            </div>
+
+            <div class="card card-top card-top-two">
+               <form>
+             <label for="budget">💰 Ngân sách tháng :</label>
+
+            <div class="input-group">
+            <input type="number" id="budget" placeholder="VD: 5000000">
+           
+             </div>
+             
+             <button type="submit" id="save-btn">Lưu</button>
+              
+        </form>
+        <p class="errbutget" id="errbutget">Please enter the amount</p>
+            </div>
+
+            <div class="information">
+                <div class="change-information">
+                    <form>
+                        <label for="name">name *</label>
+                        <input type="text" id="name" placeholder="name">
+                        <label for="phone">phone *</label>
+                        <input type="tel" id="phone" placeholder="phone">
+                        <button type="submit">change information</button>
+                    </form>
+                </div>
+
+                <div class="change-password">
+                    
+                    <label for="email">email *</label>
+                    <input type="text" id="email" placeholder="email">
+                    <label for="gender">Gender *</label>
+                    <input type="text" id="gender" placeholder="gender">
+                    <button type="submit">change password</button>
+                   
+                </div>
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <div class="menu-item active">
+                <img src="./asset/Vector (5).png" alt="">
+                <a href="./index.html">Information</a>
+            </div>
+            <div class="menu-item">
+                <img src="./asset/Vector (4).png" alt="">
+                <a href="./index2.html">Category</a>
+            </div>
+            <div class="menu-item">
+                <img src="./asset/Vector (3).png" alt="">
+                <a href="./index3.html">History</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-logout" id="logout-modal">
+        <div class="modal-content">
+            <h3>Bạn có chắc muốn đăng xuất?</h3>
+            <div class="modal-actions">
+                <button id="cancel-logout">Hủy</button>
+                <button id="confirm-logout">Đăng xuất</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/index.js"></script>
+</body>
+</html>

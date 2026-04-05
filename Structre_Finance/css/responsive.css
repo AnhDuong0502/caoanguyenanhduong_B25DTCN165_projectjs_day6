@@ -1,0 +1,123 @@
+/* cho file index */
+@media (max-width: 1024px) {
+    .outside {
+        padding: 16px 40px;
+    }
+
+    .container,
+    .container-2 {
+        padding: 20px;
+    }
+
+    .information {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .card-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .sidebar {
+        display: none; /* Ẩn sidebar cho tablet */
+    }
+}
+
+@media (max-width: 768px) {
+
+    .outside {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+        padding: 12px;
+    }
+
+    .top {
+        height: auto;
+        padding: 20px;
+    }
+
+    .form-top {
+        flex-direction: column;
+    }
+
+    .form-top input,
+    .form-top select,
+    .form-top button {
+        width: 100%;
+    }
+
+    .form-box {
+        flex-direction: column;
+    }
+
+    .form-box input,
+    .form-box select,
+    .form-box button {
+        width: 100%;
+    }
+
+    .card-list {
+        grid-template-columns: 1fr;
+    }
+
+    .history-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .tools {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .search-box input {
+        flex: 1;
+    }
+
+    .balance-box,
+    .balance-box-2 {
+        height: auto;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .outside {
+        font-size: 12px;
+    }
+
+    .mid h1,
+    .mid-2 h1 {
+        font-size: 16px;
+    }
+
+    .card {
+        padding: 12px;
+    }
+
+    .form-box {
+        padding: 10px;
+    }
+
+    .form-box button {
+        padding: 10px;
+    }
+
+    .alert-box {
+        width: 90%;
+        right: 5%;
+    }
+}
